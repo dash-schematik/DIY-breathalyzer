@@ -1,0 +1,177 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <g id="vcc5">
+      <line x1="-14" y1="0" x2="14" y2="0" stroke="#b91c1c" stroke-width="2.5"/>
+      <text x="0" y="-8" text-anchor="middle" font-size="14" font-weight="600" fill="#b91c1c">+5V</text>
+    </g>
+    <g id="vcc33">
+      <line x1="-14" y1="0" x2="14" y2="0" stroke="#7c3aed" stroke-width="2.5"/>
+      <text x="0" y="-8" text-anchor="middle" font-size="14" font-weight="600" fill="#7c3aed">+3V3</text>
+    </g>
+    <g id="gnd">
+      <line x1="-14" y1="0" x2="14" y2="0" stroke="#1f2937" stroke-width="2.5"/>
+      <line x1="-9" y1="6" x2="9" y2="6" stroke="#1f2937" stroke-width="2.5"/>
+      <line x1="-4" y1="12" x2="4" y2="12" stroke="#1f2937" stroke-width="2.5"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="840" fill="#ffffff"/>
+
+  <!-- Titel -->
+  <text x="40" y="48" font-size="26" font-weight="700" fill="#111827">Alkometer – diagram</text>
+  <text x="40" y="74" font-size="14" fill="#4b5563">Raspberry Pi Pico W + MQ-3 alkoholsensor + 0,96" OLED (SSD1306, I2C) + trykknap · Rev. 2</text>
+
+  <g stroke="#1f2937" stroke-width="2" fill="none">
+    <!-- ===== U1 Pico W ===== -->
+    <rect x="380" y="150" width="180" height="420" rx="6" fill="#ecfdf5" stroke="#047857"/>
+    <line x1="430" y1="150" x2="430" y2="110"/>
+    <line x1="510" y1="150" x2="510" y2="110"/>
+    <line x1="470" y1="570" x2="470" y2="610"/>
+    <line x1="560" y1="240" x2="600" y2="240"/>
+    <line x1="560" y1="470" x2="600" y2="470"/>
+    <line x1="560" y1="510" x2="600" y2="510"/>
+    <line x1="380" y1="220" x2="340" y2="220"/>
+    <line x1="380" y1="420" x2="340" y2="420"/>
+
+    <!-- ===== Spændingsdeler R1/R2 ===== -->
+    <line x1="600" y1="240" x2="670" y2="240"/>
+    <rect x="670" y="232" width="60" height="16" fill="#fff"/>
+    <line x1="730" y1="240" x2="760" y2="240"/>
+    <line x1="640" y1="240" x2="640" y2="262"/>
+    <rect x="632" y="262" width="16" height="50" fill="#fff"/>
+    <line x1="640" y1="312" x2="640" y2="340"/>
+
+    <!-- ===== U2 MQ-3 modul ===== -->
+    <rect x="800" y="170" width="180" height="130" rx="6" fill="#fff7ed" stroke="#c2410c"/>
+    <line x1="890" y1="170" x2="890" y2="130"/>
+    <line x1="890" y1="300" x2="890" y2="340"/>
+    <line x1="800" y1="240" x2="760" y2="240"/>
+    <line x1="800" y1="275" x2="770" y2="275"/>
+    <line x1="762" y1="267" x2="778" y2="283"/>
+    <line x1="762" y1="283" x2="778" y2="267"/>
+
+    <!-- ===== U3 OLED ===== -->
+    <rect x="800" y="430" width="180" height="130" rx="6" fill="#eff6ff" stroke="#1d4ed8"/>
+    <line x1="890" y1="430" x2="890" y2="395"/>
+    <line x1="890" y1="560" x2="890" y2="600"/>
+    <line x1="800" y1="470" x2="600" y2="470"/>
+    <line x1="800" y1="510" x2="600" y2="510"/>
+
+    <!-- ===== C1 100 µF ===== -->
+    <line x1="1060" y1="140" x2="1060" y2="226"/>
+    <line x1="1044" y1="226" x2="1076" y2="226" stroke-width="3"/>
+    <path d="M1044 240 Q1060 230 1076 240" stroke-width="3"/>
+    <line x1="1060" y1="236" x2="1060" y2="330"/>
+
+    <!-- ===== SW1 trykknap ===== -->
+    <line x1="340" y1="420" x2="294" y2="420"/>
+    <circle cx="290" cy="420" r="4" fill="#fff"/>
+    <circle cx="250" cy="420" r="4" fill="#fff"/>
+    <line x1="244" y1="406" x2="296" y2="406" stroke-width="2.5"/>
+    <line x1="270" y1="406" x2="270" y2="390"/>
+    <line x1="260" y1="390" x2="280" y2="390" stroke-width="2.5"/>
+    <line x1="246" y1="420" x2="200" y2="420"/>
+    <line x1="200" y1="420" x2="200" y2="460"/>
+
+    <!-- ===== J1 USB-strøm ===== -->
+    <rect x="130" y="190" width="150" height="60" rx="6" fill="#f3f4f6" stroke="#4b5563"/>
+    <line x1="280" y1="220" x2="340" y2="220" stroke-dasharray="6 4"/>
+  </g>
+  <circle cx="640" cy="240" r="4.5" fill="#1f2937"/>
+
+  <!-- Strøm- og stelsymboler -->
+  <use href="#vcc5" x="430" y="110"/>
+  <use href="#vcc33" x="510" y="110"/>
+  <use href="#gnd" x="470" y="610"/>
+  <use href="#gnd" x="640" y="340"/>
+  <use href="#vcc5" x="890" y="130"/>
+  <use href="#gnd" x="890" y="340"/>
+  <use href="#vcc33" x="890" y="395"/>
+  <use href="#gnd" x="890" y="600"/>
+  <use href="#vcc5" x="1060" y="140"/>
+  <use href="#gnd" x="1060" y="330"/>
+  <use href="#gnd" x="200" y="460"/>
+
+  <!-- ===== Tekst: U1 ===== -->
+  <g font-size="14" fill="#111827">
+    <text x="470" y="320" text-anchor="middle" font-size="17" font-weight="700" fill="#047857">U1</text>
+    <text x="470" y="342" text-anchor="middle" font-weight="600">Raspberry Pi Pico W</text>
+    <text x="470" y="360" text-anchor="middle" font-size="11" fill="#6b7280">(ben-nr. i parentes)</text>
+    <text x="430" y="168" text-anchor="middle" font-size="12" fill="#374151">VBUS (40)</text>
+    <text x="510" y="168" text-anchor="middle" font-size="12" fill="#374151">3V3 (36)</text>
+    <text x="470" y="562" text-anchor="middle" font-size="12" fill="#374151">GND (38)</text>
+    <text x="552" y="244" text-anchor="end" font-size="13">GP26 / ADC0 (31)</text>
+    <text x="552" y="474" text-anchor="end" font-size="13">GP4 / SDA (6)</text>
+    <text x="552" y="514" text-anchor="end" font-size="13">GP5 / SCL (7)</text>
+    <text x="388" y="224" font-size="13">micro-USB</text>
+    <text x="388" y="424" font-size="13">GP15 (20)</text>
+  </g>
+
+  <!-- ===== Tekst: R1/R2 ===== -->
+  <g font-size="14" fill="#111827">
+    <text x="700" y="224" text-anchor="middle" font-weight="700">R1</text>
+    <text x="700" y="268" text-anchor="middle" font-size="12">10 kΩ</text>
+    <text x="656" y="284" font-weight="700">R2</text>
+    <text x="656" y="300" font-size="12">15 kΩ</text>
+    <text x="604" y="232" font-size="10" fill="#7c3aed" font-style="italic">ADC, maks 3,0 V</text>
+    <text x="745" y="224" text-anchor="middle" font-size="11" fill="#b91c1c" font-style="italic">0–5 V</text>
+  </g>
+
+  <!-- ===== Tekst: U2 ===== -->
+  <g font-size="14" fill="#111827">
+    <text x="975" y="194" text-anchor="end" font-size="17" font-weight="700" fill="#c2410c">U2</text>
+    <text x="975" y="214" text-anchor="end" font-weight="600">MQ-3 modul</text>
+    <text x="975" y="232" text-anchor="end" font-size="11" fill="#6b7280">alkoholsensor</text>
+    <text x="890" y="186" text-anchor="middle" font-size="12" fill="#374151">VCC</text>
+    <text x="890" y="292" text-anchor="middle" font-size="12" fill="#374151">GND</text>
+    <text x="808" y="244" font-size="13">AO</text>
+    <text x="808" y="279" font-size="13">DO</text>
+    <text x="770" y="300" text-anchor="middle" font-size="11" fill="#6b7280">ikke forbundet</text>
+  </g>
+
+  <!-- ===== Tekst: U3 ===== -->
+  <g font-size="14" fill="#111827">
+    <text x="975" y="454" text-anchor="end" font-size="17" font-weight="700" fill="#1d4ed8">U3</text>
+    <text x="975" y="474" text-anchor="end" font-weight="600">OLED 0,96"</text>
+    <text x="975" y="492" text-anchor="end" font-size="11" fill="#6b7280">SSD1306 · I2C · 0x3C</text>
+    <text x="890" y="446" text-anchor="middle" font-size="12" fill="#374151">VCC</text>
+    <text x="890" y="552" text-anchor="middle" font-size="12" fill="#374151">GND</text>
+    <text x="808" y="474" font-size="13">SDA</text>
+    <text x="808" y="514" font-size="13">SCL</text>
+  </g>
+
+  <!-- Net-navne -->
+  <g font-size="12" fill="#1d4ed8" font-style="italic">
+    <text x="700" y="464" text-anchor="middle">SDA</text>
+    <text x="700" y="504" text-anchor="middle">SCL</text>
+    <text x="315" y="414" text-anchor="middle">KNAP</text>
+  </g>
+
+  <!-- C1, SW1, J1 tekst -->
+  <g font-size="14" fill="#111827">
+    <text x="1088" y="226" font-weight="700">C1</text>
+    <text x="1088" y="244">100 µF / 10 V</text>
+    <text x="1088" y="262" font-size="11" fill="#6b7280">elektrolyt, valgfri</text>
+    <text x="1048" y="222" text-anchor="end" font-size="13" fill="#b91c1c">+</text>
+    <text x="270" y="380" text-anchor="middle" font-weight="700">SW1</text>
+    <text x="270" y="448" text-anchor="middle" font-size="12" fill="#374151">Trykknap (NO)</text>
+    <text x="270" y="464" text-anchor="middle" font-size="11" fill="#6b7280">intern pull-up</text>
+    <text x="205" y="214" text-anchor="middle" font-weight="700">J1</text>
+    <text x="205" y="232" text-anchor="middle" font-size="12">USB-strøm 5 V</text>
+    <text x="205" y="268" text-anchor="middle" font-size="11" fill="#6b7280">powerbank / lader</text>
+    <text x="205" y="282" text-anchor="middle" font-size="11" fill="#6b7280">→ Pico W's micro-USB</text>
+  </g>
+
+  <!-- Noter -->
+  <line x1="40" y1="650" x2="1160" y2="650" stroke="#d1d5db"/>
+  <g font-size="13" fill="#374151">
+    <text x="40" y="676" font-weight="700" fill="#111827">Noter</text>
+    <text x="40" y="700">1. MQ-3's varmelegeme skal have 5 V / ca. 150 mA. Det tages fra VBUS (ben 40), som kun har 5 V, når Picoen får strøm via USB.</text>
+    <text x="40" y="720">2. R1/R2 skalerer AO (0–5 V) ned til 0–3,0 V. GP26 tåler højst 3,3 V, så R1/R2 må aldrig udelades. Koden ganger tilbage med 25/15.</text>
+    <text x="40" y="740">3. OLED'en forsynes fra 3V3 (OUT), så I2C-signalerne er 3,3 V. Benrækkefølgen på OLED-moduler varierer, så følg teksten på printet.</text>
+    <text x="40" y="760">4. C1 placeres tæt ved MQ-3's VCC/GND og dæmper spændingsfald, når varmelegemet tænder. Den kan udelades.</text>
+    <text x="40" y="780">5. SW1 forbinder GP15 til GND. Der bruges ingen ekstern modstand, fordi koden aktiverer INPUT_PULLUP.</text>
+    <text x="40" y="800">6. Alle +5V-symboler er VBUS, alle +3V3-symboler er 3V3 (OUT), og alle stelsymboler er fælles GND.</text>
+    <text x="40" y="820">7. R1 og R2 kan loddes direkte i ledningen mellem MQ-3 og Picoen og isoleres med krympeflex.</text>
+  </g>
+</svg>

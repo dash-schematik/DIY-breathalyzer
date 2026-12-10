@@ -1,0 +1,11 @@
+{
+  "name": "alkometer-kabinet",
+  "private": true,
+  "description": "Genererer STL-filer til alkometer-kabinettet (Pico W)",
+  "scripts": {
+    "generer": "node generer_kabinet.js"
+  },
+  "dependencies": {
+    "manifold-3d": "^4.0.0"
+  }
+}
